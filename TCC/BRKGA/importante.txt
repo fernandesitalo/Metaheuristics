@@ -1,0 +1,7 @@
+rodar comando 
+pypy3 _main [parametros] > out.txt 
+
+no mesmo lugar desse arquivo, passa salvar as saidas em arquivos separados.
+
+
+fazer script para isso.

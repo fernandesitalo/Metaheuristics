@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+venv/
+.venv/
+env/
+
+# IDEs
+.idea/
+.vscode/
+*.iml
+
+# C/C++ build artifacts
+*.o
+*.out
+*.exe
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets / Licenses
+.env
+.env.*
+*.lic
